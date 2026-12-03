@@ -102,7 +102,7 @@ These exams are close and buying is heavy, but the best sellers are under $100. 
 | **ABSITE** (surgery residents) | **Jan 29 – Feb 2, 2027** | *Behind the Knife ABSITE Podcast Companion, 4th ed. 2027* | $59.99 | #14,707 | Released Nov 18, 2026. Already **#1 New Release** and **#3 Best Seller** in Medical Test Prep (~8/day). *The ABSITE Review* (8th ed.) is at #50,217. |
 | **USMLE Step 1** | Year-round | *First Aid for the USMLE Step 1 2027* (37th ed.) | $49.99 list | #37,037 on **pre-orders** | Comes out Jan 8, 2027. It will likely jump on release. |
 | **NCLEX-RN** | Year-round, with a surge after December graduation | *Saunders Comprehensive Review NCLEX-RN* 9th ed. / **10th ed.** | $53.64 / pre-order | #7,091 / #55,130 | 10th edition comes out **Jan 12, 2027**. |
-| **NBRC respiratory therapy** | **New single exam launches Jan 1, 2027** (replaces TMC + CSE) | Many new independent "NBRC 2027" guides | $28–$40 | Best one checked: ~#194,000 | A brand-new exam with **no clear leader or premium book yet** |
+| **NBRC respiratory therapy** | **New single exam launches Jan 1, 2027** (replaces TMC + CSE) | Many new independent "NBRC 2027" guides | $28–$40 | Best one checked: ~#194,000 | A brand-new exam with **no clear leader or premium book yet**. Elsevier's *Comprehensive Respiratory Therapist Exam Review* 7th ed. ($123.99 list) follows the 2020 outline, and its 8th edition isn't due until **June 1, 2027**. The official 2027 content outline is public on nbrc.org. |
 | **NPTE (physical therapy)** | PT: **Jan 26–27, 2027** (register by Dec 22). PTA: Jan 5–6 | No NPTE book in Amazon's PT top 50 | – | – | Scorebuilders ($99) and TherapyEd mostly sell direct, not on Amazon |
 
 ---
